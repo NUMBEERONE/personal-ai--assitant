@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The backend usually runs on your PC on the home network as plain http://192.168.x.x:8000.
+     Android blocks cleartext HTTP by default, so it is allowed here. This exposes the device token
+     to anyone sniffing your Wi-Fi. For anything beyond a trusted home network use HTTPS
+     (e.g. Tailscale `tailscale serve`) and set this to false. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

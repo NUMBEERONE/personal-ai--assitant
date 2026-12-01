@@ -1,0 +1,11 @@
+backend/.env
+backend/data/
+backend/secrets/
+backend/.venv/
+**/__pycache__/
+.pytest_cache/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk

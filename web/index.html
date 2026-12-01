@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal AI Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div id="login" class="login hidden">
+    <form id="login-form" class="card login-card">
+      <h1>🗓️ Personal AI Assistant</h1>
+      <p class="muted">Enter the key from <code>backend/data/ADMIN_KEY.txt</code>.</p>
+      <input id="login-key" type="password" autocomplete="current-password" placeholder="Login key" required />
+      <button type="submit">Log in</button>
+      <p id="login-error" class="error"></p>
+    </form>
+  </div>
+
+  <div id="shell" class="shell hidden">
+    <nav class="nav">
+      <div class="brand">🗓️ <span>Assistant</span></div>
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/chat" data-route="chat">Chat</a>
+      <a href="#/week" data-route="week">Week</a>
+      <a href="#/events" data-route="events">Events</a>
+      <a href="#/tasks" data-route="tasks">Tasks</a>
+      <a href="#/alarms" data-route="alarms">Alarms</a>
+      <a href="#/documents" data-route="documents">Documents</a>
+      <a href="#/calendars" data-route="calendars">Calendars</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+      <div class="nav-foot">
+        <div id="ai-status" class="pill">AI: …</div>
+        <button id="logout" class="link">Log out</button>
+      </div>
+    </nav>
+    <main id="view" class="view"></main>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
